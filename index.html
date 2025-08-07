@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>산본고등학교 급식정보</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ 산본고등학교 급식정보</h1>
+        </header>
+        
+        <main>
+            <div class="date-input-section">
+                <label for="mealDate">급식 날짜를 선택하세요:</label>
+                <input type="date" id="mealDate" />
+                <button id="searchBtn">급식정보 검색</button>
+            </div>
+            
+            <div class="loading" id="loading" style="display: none;">
+                <p>급식정보를 불러오는 중...</p>
+            </div>
+            
+            <div class="meal-info" id="mealInfo">
+                <p class="no-data">날짜를 선택하고 검색 버튼을 클릭하세요.</p>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
